@@ -1,0 +1,9 @@
+build/
+local.paths.ps1
+*.jar
+*.bak
+*.log
+*.class
+.idea/
+.vscode/
+.gradle/
